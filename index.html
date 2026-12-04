@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Task Manager</h1>
+        <p>Organize your daily tasks</p>
+
+        <!-- Add Task Section -->
+        <div class="task-input">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task"
+            >
+
+            <button id="addTaskButton">Add Task</button>
+
+        </div>
+
+     
+        <div class="statistics">
+
+            <div>
+                <h3>Total Tasks</h3>
+                <p id="totalCount">0</p>
+            </div>
+
+            <div>
+                <h3>Completed</h3>
+                <p id="completedCount">0</p>
+            </div>
+
+            <div>
+                <h3>Pending</h3>
+                <p id="pendingCount">0</p>
+            </div>
+
+        </div>
+
+        <!-- Task Filters -->
+        <div class="filters">
+
+            <button class="filterButton" data-filter="all">
+                All
+            </button>
+
+            <button class="filterButton" data-filter="completed">
+                Completed
+            </button>
+
+            <button class="filterButton" data-filter="pending">
+                Pending
+            </button>
+
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+
+        <!-- Daily Quote -->
+        <div class="quote-section">
+
+            <h2>Daily Motivation</h2>
+
+            <p id="quoteText">Loading quote...</p>
+
+            <p id="quoteAuthor"></p>
+
+            <button id="newQuoteButton">New Quote</button>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
